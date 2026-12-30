@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="Rich.Api.Tests/Rich.Api.Tests.csproj" />
-  <Project Path="Rich.Api/Rich.Api.csproj" />
-</Solution>
